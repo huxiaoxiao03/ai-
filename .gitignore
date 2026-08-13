@@ -1,0 +1,25 @@
+# ===== Python / 虚拟环境 =====
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# ===== IDE / 编辑器 =====
+.idea/
+.vscode/
+*.iml
+
+# ===== 运行时数据（用户会话、日志）=====
+assistant/sessions/
+nginx-ai-partner/logs/
+
+# ===== Nginx 二进制、自带文档与系统文件 =====
+nginx-ai-partner/nginx.exe
+nginx-ai-partner/contrib/
+nginx-ai-partner/docs/
+
+# ===== 系统文件 =====
+.DS_Store
+Thumbs.db
